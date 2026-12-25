@@ -4,10 +4,6 @@ metadata:
   name: multi-cont
 spec: 
   containers:
-  - name: nginx
-    image: nginx:1.26
-    ports:
-    - containerPort: 80
 
   - name: almalinux
     image: almalinux:9
