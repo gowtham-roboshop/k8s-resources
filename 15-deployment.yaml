@@ -19,5 +19,5 @@ spec:
     spec:
       containers:
       - name: php-redis
-        image: almalinux:9
+        image: nginx
         
