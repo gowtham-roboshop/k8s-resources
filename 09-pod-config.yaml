@@ -1,6 +1,7 @@
 apiVersion: v1
 kind: Pod
-metadata: pod-config
+metadata: 
+  name: pod-config
 spec:
   containers:
   - name: nginx
