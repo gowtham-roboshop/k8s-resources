@@ -14,5 +14,5 @@ spec:
     value: "true"
     effect: "NoExecute"
   nodeSelector: 
-    workloads: gpu 
+    project: roboshop 
 
